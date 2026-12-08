@@ -1,0 +1,66 @@
+name: Deploy upload to gh-pages
+
+# publish.py pushes the built site as base64 tar parts to a temporary
+# branch named upload-<build id>. The final push adds payload/manifest.json.
+# This job unpacks the payload onto gh-pages, then deletes the upload branch.
+on:
+  push:
+    branches: ["upload-*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout upload branch
+        uses: actions/checkout@v4
+        with:
+          path: upload
+          fetch-depth: 1
+
+      - name: Is the payload complete?
+        id: ready
+        run: |
+          if [ -f upload/payload/manifest.json ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Manifest not pushed yet; waiting for the final push."
+          fi
+
+      - name: Checkout gh-pages
+        if: steps.ready.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: pages
+          fetch-depth: 1
+
+      - name: Apply payload
+        if: steps.ready.outputs.ready == 'true'
+        run: python3 upload/tools/apply_payload.py upload/payload pages
+
+      - name: Commit and push gh-pages
+        if: steps.ready.outputs.ready == 'true'
+        run: |
+          BUILD=$(python3 -c "import json;print(json.load(open('upload/payload/manifest.json'))['build_id'])")
+          cd pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -q -m "Publish build ${BUILD}"
+            git push origin gh-pages
+          fi
+
+      - name: Delete upload branch
+        if: steps.ready.outputs.ready == 'true'
+        run: git -C upload push origin --delete "${GITHUB_REF_NAME}"
