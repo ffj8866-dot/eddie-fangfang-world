@@ -1,0 +1,54 @@
+{
+ "series_en": "Eddie's Time-Cube Adventures",
+ "series_zh": "Eddie 的时空方块冒险",
+ "episodes": [
+  {
+   "number": 1,
+   "title_en": "The Secret of the Golden Crown",
+   "title_zh": "金王冠的秘密",
+   "date": "2026-11-23",
+   "url": "episodes/001/",
+   "audio": "media/ep-001/episode-001.mp3"
+  },
+  {
+   "number": 2,
+   "title_en": "The Bronze Dragons That Send Word",
+   "title_zh": "会报信的青铜龙",
+   "date": "2026-11-23",
+   "url": "episodes/002/",
+   "audio": "media/ep-002/episode-002.mp3"
+  },
+  {
+   "number": 3,
+   "title_en": "The Giant Rocket and the Ten-Second Countdown",
+   "title_zh": "倒数十秒的大火箭",
+   "date": "2026-11-24",
+   "url": "episodes/003/",
+   "audio": "media/ep-003/episode-003.mp3"
+  },
+  {
+   "number": 4,
+   "title_en": "The Eagle Has Landed!",
+   "title_zh": "老鹰着陆啦！",
+   "date": "2026-11-25",
+   "url": "episodes/004/",
+   "audio": "media/ep-004/episode-004.mp3"
+  },
+  {
+   "number": 5,
+   "title_en": "An Oasis in a Sea of Sand",
+   "title_zh": "沙海里的绿洲",
+   "date": "2026-11-26",
+   "url": "episodes/005/",
+   "audio": "media/ep-005/episode-005.mp3"
+  },
+  {
+   "number": 6,
+   "title_en": "The Himalayas: The Secret of the Plate Crash",
+   "title_zh": "喜马拉雅：板块碰撞的秘密",
+   "date": "2026-11-29",
+   "url": "episodes/006/",
+   "audio": "media/ep-006/episode-006.mp3"
+  }
+ ]
+}

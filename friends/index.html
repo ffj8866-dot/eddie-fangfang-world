@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eddie&#x27;s Friends · 好友页 — Eddie&#x27;s Fangfang World</title>
+<meta name="description" content="Eddie&#x27;s Fangfang World — Minecraft-style story adventures with comics, audio and scripts.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5da037">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/pressstart2p.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../assets/styles.css?v=4f2a3be0e2">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="grass" aria-hidden="true"></div>
+  <div class="wrap nav">
+    <a class="logo" href="../"><span class="logo-block" aria-hidden="true"></span><span><b>Eddie's Fangfang World</b><span class="zh" lang="zh-Hans">Eddie的方方世界</span></span></a>
+    <nav class="links" aria-label="Main"><a href="../">Home<span class="zh">首页</span></a><a href="../episodes/">Episodes<span class="zh">故事</span></a><a href="../friends/" aria-current="page">Friends<span class="zh">好友</span></a></nav>
+  </div>
+  <div class="dirt" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="ep-hero"><div class="wrap">
+  <h1>Eddie's Friends</h1><p class="zh-title" lang="zh-Hans">Eddie 的好友页</p>
+  <p class="meta">Tell us what you liked, and what adventure Eddie and Fangfang should go on next!<br><span lang="zh-Hans">欢迎留下你的反馈，还有你最想看的下一段故事！</span></p>
+</div></section>
+<section class="sec"><div class="wrap two">
+  <form class="form" id="friends-form" data-mode="closed" onsubmit="return false">
+    <div><label for="f-nick">Your nickname <span lang="zh-Hans">你的昵称</span></label>
+      <input id="f-nick" name="nickname" type="text" maxlength="40" required autocomplete="off" placeholder="e.g. Creeper Fan 88">
+      <span class="hint">A first name or nickname is enough. 写昵称或名字就好。</span></div>
+    <div><span style="font-weight:900;display:block;margin-bottom:6px">What kind of message? <span lang="zh-Hans">留言类型</span></span>
+      <div class="choices">
+        <label><input type="radio" name="type" value="Story idea 故事点子" checked>Story idea <span lang="zh-Hans">故事点子</span></label>
+        <label><input type="radio" name="type" value="Feedback 反馈">Feedback <span lang="zh-Hans">反馈</span></label>
+        <label><input type="radio" name="type" value="Other 其他">Other <span lang="zh-Hans">其他</span></label>
+      </div></div>
+    <div><label for="f-ep">About an episode? (optional) <span lang="zh-Hans">关于哪一集（可不选）</span></label>
+      <select id="f-ep" name="episode"><option value="">— Any / 不限 —</option><option value="Episode 6: The Himalayas: The Secret of the Plate Crash">Episode 6 · The Himalayas: The Secret of the Plate Crash</option><option value="Episode 5: An Oasis in a Sea of Sand">Episode 5 · An Oasis in a Sea of Sand</option><option value="Episode 4: The Eagle Has Landed!">Episode 4 · The Eagle Has Landed!</option><option value="Episode 3: The Giant Rocket and the Ten-Second Countdown">Episode 3 · The Giant Rocket and the Ten-Second Countdown</option><option value="Episode 2: The Bronze Dragons That Send Word">Episode 2 · The Bronze Dragons That Send Word</option><option value="Episode 1: The Secret of the Golden Crown">Episode 1 · The Secret of the Golden Crown</option></select></div>
+    <div><label for="f-msg">Your message <span lang="zh-Hans">留言内容</span></label>
+      <textarea id="f-msg" name="message" maxlength="1500" required placeholder="Where should the time cube go next? 时空方块下一站去哪里？"></textarea></div>
+    <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" id="f-hp" tabindex="-1" autocomplete="off"></label></div>
+    <div class="status err" style="display:block">The message box opens very soon! <span lang="zh-Hans">留言箱马上就开放，请过几天再来！</span></div>
+    <div><button class="btn btn-gold" type="submit" disabled>Send message &#9654; <span class="zh">发送</span></button></div>
+    <div class="status" id="form-status" role="status" aria-live="polite"></div>
+  </form>
+  <div style="display:grid;gap:18px;align-content:start">
+    <div class="privacy"><p style="margin:0 0 8px"><strong>&#128274; Private messages</strong></p>
+      <p style="margin:0 0 8px">Messages go straight to Eddie's family. Nothing is shown on this website.</p>
+      <p style="margin:0 0 8px">Please don't write your full name, address, school, phone number or email.</p>
+      <p style="margin:0" lang="zh-Hans">留言只会发给 Eddie 的家人，不会显示在网站上。请不要写全名、地址、学校、电话或邮箱。</p></div>
+    <div class="sign"><p><strong>Idea starters</strong> <span lang="zh-Hans">点子灵感</span></p>
+      <p>&#11088; A place in the world you want to visit<br>&#11088; A famous inventor or explorer to meet<br>&#11088; A science mystery to solve<br>&#11088; A new friend for Fangfang</p>
+      <p lang="zh-Hans">想去的地方、想见的发明家、想解开的科学谜题、方方的新朋友……</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="ftr">
+  <div class="bedrock" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="t">Eddie's Fangfang World</p>
+    <p lang="zh-Hans">Eddie的方方世界 · 方方故事集</p>
+    <p>Story adventures made for Eddie. Inspired by blocky games; not an official Minecraft product.</p>
+    <p><a href="../friends/">Send Eddie a message · 给 Eddie 留言</a></p>
+  </div>
+</footer>
+<script src="../assets/app.js?v=665fd96a9f" defer></script>
+</body>
+</html>
