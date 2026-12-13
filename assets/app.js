@@ -47,22 +47,79 @@
     langBtns.forEach(function (b) { b.addEventListener("click", function () { setLang(b.getAttribute("data-lang-btn")); }); });
     setLang(store.get("ff-lang") || "en");
 
-    /* audio: speed + resume */
+    /* audio: English/中文 switch (only when this episode has an English version) + speed + resume */
     var audio = document.getElementById("ep-audio");
     if (audio) {
-      var key = "ff-pos-" + ep;
-      var saved = parseFloat(store.get(key) || "0");
+      var srcs = { en: audio.getAttribute("data-src-en"), zh: audio.getAttribute("data-src-zh") };
+      var bilingual = !!(srcs.en && srcs.zh);
+      var langBtnsA = document.querySelectorAll("[data-audio-lang]");
+      var durSpan = document.getElementById("audio-dur");
+      var lang = "zh";                       // episodes without English audio stay Chinese-only
+      if (bilingual) {
+        var pref = store.get("ff-audio-lang");   // visitor's choice, shared by all episodes
+        lang = (pref === "zh" || pref === "en") ? pref : (audio.getAttribute("data-default-lang") || "en");
+      }
+      var key = "ff-pos-" + ep;              // Chinese keeps the old key, so saved positions survive
+      function posKey(l) { return l === "en" ? key + "-en" : key; }
+      var saved = 0, pendingSeek = false, playAfterSeek = false, rate = 1, last = 0;
+      function fmt(t) { t = Math.round(t || 0); return Math.floor(t / 60) + ":" + (t % 60 < 10 ? "0" : "") + (t % 60); }
+      function showLang(l) {
+        langBtnsA.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-audio-lang") === l)); });
+        audio.setAttribute("data-lang", l);
+      }
+      function loadLang(l, resumeAt, autoplay) {
+        lang = l;
+        saved = resumeAt || 0; pendingSeek = true; last = saved;
+        playAfterSeek = !!autoplay;            // start playing only once the position is restored
+        audio.src = srcs[l];
+        audio.load();
+        showLang(l);
+      }
+      if (bilingual) {
+        if (audio.getAttribute("src") !== srcs[lang]) {
+          // remembered choice is Chinese: swap before playback starts (no download of the English file yet)
+          audio.src = srcs[lang];
+        }
+        showLang(lang);
+        langBtnsA.forEach(function (b) {
+          b.addEventListener("click", function () {
+            var l = b.getAttribute("data-audio-lang");
+            if (l === lang || !srcs[l]) return;
+            store.set("ff-audio-lang", l);     // remember only real choices
+            if (audio.currentTime > 0) store.set(posKey(lang), String(audio.ended ? 0 : audio.currentTime));
+            var wasPlaying = !audio.paused && !audio.ended;
+            var t = audio.currentTime || 0;
+            loadLang(l, t, wasPlaying);        // continue at the same moment in the other language
+          });
+        });
+      }
+      saved = parseFloat(store.get(posKey(lang)) || "0"); pendingSeek = true;
+      function restorePosition() {
+        // called on loadedmetadata and canplay: some browsers ignore a seek made while the new
+        // source is still loading (readyState < HAVE_CURRENT_DATA), so retry until it sticks
+        if (!pendingSeek) return;
+        var target = (saved > 5 && saved < audio.duration - 5) ? saved : 0;
+        if (target > 0 && audio.readyState < 2) return;          // not seekable yet → wait for canplay
+        pendingSeek = false;
+        if (Math.abs(audio.currentTime - target) > 0.5) audio.currentTime = target;
+        if (playAfterSeek) { playAfterSeek = false; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+      }
       audio.addEventListener("loadedmetadata", function () {
-        if (saved > 5 && saved < audio.duration - 5) audio.currentTime = saved;
+        restorePosition();
+        audio.playbackRate = rate;
+        if (durSpan && isFinite(audio.duration)) durSpan.textContent = "· " + fmt(audio.duration);
       });
-      var last = 0;
+      audio.addEventListener("canplay", restorePosition);
+      audio.addEventListener("ratechange", function () { if (audio.playbackRate !== rate && audio.readyState > 0) audio.playbackRate = rate; });
       audio.addEventListener("timeupdate", function () {
-        if (Math.abs(audio.currentTime - last) > 4) { last = audio.currentTime; store.set(key, String(audio.currentTime)); }
+        if (Math.abs(audio.currentTime - last) > 4) { last = audio.currentTime; store.set(posKey(lang), String(audio.currentTime)); }
       });
-      audio.addEventListener("ended", function () { store.set(key, "0"); });
+      audio.addEventListener("pause", function () { if (!audio.ended && audio.currentTime > 0) store.set(posKey(lang), String(audio.currentTime)); });
+      audio.addEventListener("ended", function () { store.set(posKey(lang), "0"); });
       document.querySelectorAll("[data-speed]").forEach(function (b) {
         b.addEventListener("click", function () {
-          audio.playbackRate = parseFloat(b.getAttribute("data-speed"));
+          rate = parseFloat(b.getAttribute("data-speed"));
+          audio.playbackRate = rate;
           document.querySelectorAll("[data-speed]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
         });
       });

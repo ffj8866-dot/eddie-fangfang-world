@@ -8,7 +8,8 @@
    "title_zh": "金王冠的秘密",
    "date": "2026-11-23",
    "url": "episodes/001/",
-   "audio": "media/ep-001/episode-001.mp3"
+   "audio": "media/ep-001/episode-001.mp3",
+   "audio_en": "media/ep-001/episode-001-en.mp3"
   },
   {
    "number": 2,
@@ -16,7 +17,8 @@
    "title_zh": "会报信的青铜龙",
    "date": "2026-11-23",
    "url": "episodes/002/",
-   "audio": "media/ep-002/episode-002.mp3"
+   "audio": "media/ep-002/episode-002.mp3",
+   "audio_en": "media/ep-002/episode-002-en.mp3"
   },
   {
    "number": 3,
@@ -24,7 +26,8 @@
    "title_zh": "倒数十秒的大火箭",
    "date": "2026-11-24",
    "url": "episodes/003/",
-   "audio": "media/ep-003/episode-003.mp3"
+   "audio": "media/ep-003/episode-003.mp3",
+   "audio_en": "media/ep-003/episode-003-en.mp3"
   },
   {
    "number": 4,
@@ -32,7 +35,8 @@
    "title_zh": "老鹰着陆啦！",
    "date": "2026-11-25",
    "url": "episodes/004/",
-   "audio": "media/ep-004/episode-004.mp3"
+   "audio": "media/ep-004/episode-004.mp3",
+   "audio_en": "media/ep-004/episode-004-en.mp3"
   },
   {
    "number": 5,
@@ -40,7 +44,8 @@
    "title_zh": "沙海里的绿洲",
    "date": "2026-11-26",
    "url": "episodes/005/",
-   "audio": "media/ep-005/episode-005.mp3"
+   "audio": "media/ep-005/episode-005.mp3",
+   "audio_en": "media/ep-005/episode-005-en.mp3"
   },
   {
    "number": 6,
@@ -48,7 +53,8 @@
    "title_zh": "喜马拉雅：板块碰撞的秘密",
    "date": "2026-11-29",
    "url": "episodes/006/",
-   "audio": "media/ep-006/episode-006.mp3"
+   "audio": "media/ep-006/episode-006.mp3",
+   "audio_en": "media/ep-006/episode-006-en.mp3"
   },
   {
    "number": 7,
@@ -56,7 +62,8 @@
    "title_zh": "喜马拉雅：会走路的冰河",
    "date": "2026-11-30",
    "url": "episodes/007/",
-   "audio": "media/ep-007/episode-007.mp3"
+   "audio": "media/ep-007/episode-007.mp3",
+   "audio_en": "media/ep-007/episode-007-en.mp3"
   },
   {
    "number": 8,
@@ -64,7 +71,8 @@
    "title_zh": "喜马拉雅：亚洲水塔的大河",
    "date": "2026-11-30",
    "url": "episodes/008/",
-   "audio": "media/ep-008/episode-008.mp3"
+   "audio": "media/ep-008/episode-008.mp3",
+   "audio_en": "media/ep-008/episode-008-en.mp3"
   }
  ]
 }

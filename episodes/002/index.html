@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#5da037">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../assets/pressstart2p.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/styles.css?v=5fba895aa8">
+<link rel="stylesheet" href="../../assets/styles.css?v=e5a61b94f8">
 </head>
 <body class="show-en">
 <a class="skip" href="#main">Skip to content</a>
@@ -34,12 +34,20 @@
   <div class="wrap" style="display:grid;gap:26px">
     <div class="panel audio-box" id="listen">
       <h2>&#127911; Listen <span class="zh" lang="zh-Hans">听故事</span></h2>
-      <audio id="ep-audio" controls preload="metadata" src="../../media/ep-002/episode-002.mp3">Your browser can't play audio. <a href="../../media/ep-002/episode-002.mp3">Download the MP3</a>.</audio>
+      <div class="audio-lang no-js-hide" role="group" aria-label="Audio language 音频语言">
+        <span class="audio-lang-label">Language <span class="zh" lang="zh-Hans">语言</span>:</span>
+        <div class="audio-lang-opts">
+          <button class="btn btn-small" type="button" data-audio-lang="en" aria-pressed="true">English <span class="dur">3:50</span></button>
+          <span class="audio-lang-sep" aria-hidden="true">|</span>
+          <button class="btn btn-small" type="button" data-audio-lang="zh" aria-pressed="false"><span class="zh" lang="zh-Hans">中文</span> <span class="dur">4:14</span></button>
+        </div>
+      </div>
+      <audio id="ep-audio" controls preload="metadata" src="../../media/ep-002/episode-002-en.mp3" data-src-en="../../media/ep-002/episode-002-en.mp3" data-src-zh="../../media/ep-002/episode-002.mp3" data-default-lang="en">Your browser can't play audio. <a href="../../media/ep-002/episode-002-en.mp3">English MP3</a> · <a href="../../media/ep-002/episode-002.mp3" lang="zh-Hans">中文 MP3</a>.</audio>
       <div class="speed"><span>Speed 语速:</span>
         <button class="btn btn-small btn-stone" type="button" data-speed="0.85" aria-pressed="false">Slow 0.85×</button>
         <button class="btn btn-small btn-stone" type="button" data-speed="1" aria-pressed="true">Normal 1×</button>
         <button class="btn btn-small btn-stone" type="button" data-speed="1.15" aria-pressed="false">Fast 1.15×</button>
-        <span>· 4:14</span></div>
+        <span id="audio-dur">· 3:50</span></div>
     </div>
     <div class="panel" id="comic">
       <div class="row-between" style="margin-bottom:12px"><h2 style="margin:0">&#128214; Comic <span class="zh" lang="zh-Hans">连环画</span></h2>
@@ -183,6 +191,6 @@ Hint: think about what you see on a pond when you toss in a small pebble.</figca
     <p><a href="../../friends/">Send Eddie a message · 给 Eddie 留言</a></p>
   </div>
 </footer>
-<script src="../../assets/app.js?v=665fd96a9f" defer></script>
+<script src="../../assets/app.js?v=0b1c9df3c5" defer></script>
 </body>
 </html>
