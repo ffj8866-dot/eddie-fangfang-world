@@ -73,6 +73,87 @@
    "url": "episodes/008/",
    "audio": "media/ep-008/episode-008.mp3",
    "audio_en": "media/ep-008/episode-008-en.mp3"
+  },
+  {
+   "number": 9,
+   "title_en": "The Three Gorges: Li Bai's Speedy Little Boat",
+   "title_zh": "三峡：李白的轻舟",
+   "date": "2026-11-30",
+   "url": "episodes/009/",
+   "audio": "media/ep-009/episode-009.mp3",
+   "audio_en": "media/ep-009/episode-009-en.mp3"
+  },
+  {
+   "number": 10,
+   "title_en": "The Three Gorges: Racing the Rapids to Jiangling",
+   "title_zh": "三峡：闯过急滩到江陵",
+   "date": "2026-12-01",
+   "url": "episodes/010/",
+   "audio": "media/ep-010/episode-010.mp3",
+   "audio_en": "media/ep-010/episode-010-en.mp3"
+  },
+  {
+   "number": 11,
+   "title_en": "Alaska: The Dancing Green Curtains",
+   "title_zh": "阿拉斯加：会跳舞的绿窗帘",
+   "date": "2026-12-01",
+   "url": "episodes/011/",
+   "audio": "media/ep-011/episode-011.mp3",
+   "audio_en": "media/ep-011/episode-011-en.mp3"
+  },
+  {
+   "number": 12,
+   "title_en": "The Pyramids: The Secret of the Giant Stones",
+   "title_zh": "金字塔：搬巨石的秘密",
+   "date": "2026-12-02",
+   "url": "episodes/012/",
+   "audio": "media/ep-012/episode-012.mp3",
+   "audio_en": "media/ep-012/episode-012-en.mp3"
+  },
+  {
+   "number": 13,
+   "title_en": "The Nile: Sirius and the Great Flood",
+   "title_zh": "尼罗河：天狼星和大洪水",
+   "date": "2026-12-02",
+   "url": "episodes/013/",
+   "audio": "media/ep-013/episode-013.mp3",
+   "audio_en": "media/ep-013/episode-013-en.mp3"
+  },
+  {
+   "number": 14,
+   "title_en": "Yellowstone: Right-on-Time Old Faithful",
+   "title_zh": "黄石公园：准时的“老忠实”",
+   "date": "2026-12-03",
+   "url": "episodes/014/",
+   "audio": "media/ep-014/episode-014.mp3",
+   "audio_en": "media/ep-014/episode-014-en.mp3"
+  },
+  {
+   "number": 15,
+   "title_en": "Yellowstone: The Secret of the Rainbow Pot",
+   "title_zh": "黄石公园：彩虹锅里的秘密",
+   "date": "2026-12-03",
+   "url": "episodes/015/",
+   "audio": "media/ep-015/episode-015.mp3",
+   "audio_en": "media/ep-015/episode-015-en.mp3"
+  },
+  {
+   "number": 16,
+   "title_en": "The Transcontinental Railroad: Cutting Through the Granite Mountain",
+   "title_zh": "横贯大陆铁路：凿穿花岗岩大山",
+   "date": "2026-12-04",
+   "url": "episodes/016/",
+   "audio": "media/ep-016/episode-016.mp3",
+   "audio_en": "media/ep-016/episode-016-en.mp3"
+  },
+  {
+   "number": 17,
+   "title_en": "The Transcontinental Railroad: Ten Miles in One Day",
+   "title_zh": "横贯大陆铁路：一天铺十六公里",
+   "date": "2026-12-04",
+   "url": "episodes/017/",
+   "audio": "media/ep-017/episode-017.mp3",
+   "audio_en": "media/ep-017/episode-017-en.mp3"
   }
  ]
 }
