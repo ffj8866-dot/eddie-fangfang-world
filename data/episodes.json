@@ -154,6 +154,33 @@
    "url": "episodes/017/",
    "audio": "media/ep-017/episode-017.mp3",
    "audio_en": "media/ep-017/episode-017-en.mp3"
+  },
+  {
+   "number": 18,
+   "title_en": "The Little Stars Beside Jupiter",
+   "title_zh": "木星旁边的小星星",
+   "date": "2026-12-05",
+   "url": "episodes/018/",
+   "audio": "media/ep-018/episode-018.mp3",
+   "audio_en": "media/ep-018/episode-018-en.mp3"
+  },
+  {
+   "number": 19,
+   "title_en": "How Tall Are the Mountains on the Moon?",
+   "title_zh": "月亮上的山有多高？",
+   "date": "2026-12-05",
+   "url": "episodes/019/",
+   "audio": "media/ep-019/episode-019.mp3",
+   "audio_en": "media/ep-019/episode-019-en.mp3"
+  },
+  {
+   "number": 20,
+   "title_en": "Movable Type Made of Clay",
+   "title_zh": "泥巴做的活字",
+   "date": "2026-12-06",
+   "url": "episodes/020/",
+   "audio": "media/ep-020/episode-020.mp3",
+   "audio_en": "media/ep-020/episode-020-en.mp3"
   }
  ]
 }
