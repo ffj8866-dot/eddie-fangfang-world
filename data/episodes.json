@@ -181,6 +181,24 @@
    "url": "episodes/020/",
    "audio": "media/ep-020/episode-020.mp3",
    "audio_en": "media/ep-020/episode-020-en.mp3"
+  },
+  {
+   "number": 21,
+   "title_en": "The Needle That Leans a Little East",
+   "title_zh": "偏东一点点的针",
+   "date": "2026-12-06",
+   "url": "episodes/021/",
+   "audio": "media/ep-021/episode-021.mp3",
+   "audio_en": "media/ep-021/episode-021-en.mp3"
+  },
+  {
+   "number": 22,
+   "title_en": "The Little Leaf on the Continental Divide",
+   "title_zh": "分水岭上的小树叶",
+   "date": "2026-12-07",
+   "url": "episodes/022/",
+   "audio": "media/ep-022/episode-022.mp3",
+   "audio_en": "media/ep-022/episode-022-en.mp3"
   }
  ]
 }
