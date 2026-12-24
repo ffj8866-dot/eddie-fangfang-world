@@ -199,6 +199,15 @@
    "url": "episodes/022/",
    "audio": "media/ep-022/episode-022.mp3",
    "audio_en": "media/ep-022/episode-022-en.mp3"
+  },
+  {
+   "number": 23,
+   "title_en": "One Message, Four Languages",
+   "title_zh": "四种语言传一句话",
+   "date": "2026-12-07",
+   "url": "episodes/023/",
+   "audio": "media/ep-023/episode-023.mp3",
+   "audio_en": "media/ep-023/episode-023-en.mp3"
   }
  ]
 }
