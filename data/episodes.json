@@ -226,6 +226,15 @@
    "url": "episodes/025/",
    "audio": "media/ep-025/episode-025.mp3",
    "audio_en": "media/ep-025/episode-025-en.mp3"
+  },
+  {
+   "number": 26,
+   "title_en": "Iceland: An Island Grows Out of the Sea",
+   "title_zh": "冰岛：海里长出一座岛",
+   "date": "2026-12-09",
+   "url": "episodes/026/",
+   "audio": "media/ep-026/episode-026.mp3",
+   "audio_en": "media/ep-026/episode-026-en.mp3"
   }
  ]
 }
